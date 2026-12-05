@@ -18,7 +18,7 @@ Currently building practical AI applications, backend services, and production-o
 Agentic AI, RAG applications & LLM-powered systems
 
 🌱 I’m currently learning  
-Deep Learning, Neural Networks, Perceptron, t-SNE & Advanced Cloud/DevOps
+Deep Learning, Neural Networks, Perceptron, t-SNE & Advanced Cloud/DevOps, AI Agents
 
 💬 Ask me about  
 Machine Learning (from scratch with NumPy), LLMs, RAG, LLM Fine-Tuning, ASP.NET Core, REST APIs, Docker & CI/CD
