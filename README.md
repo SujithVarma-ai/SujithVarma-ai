@@ -9,25 +9,18 @@ I have hands-on experience with LLM applications, model fine-tuning, AI evaluati
 ## 💫 About Me
 
 🔭 **Currently working on**
-- End-to-end Machine Learning project — AgriSupply Intelligence
-- Agentic AI and multi-agent applications
-- RAG systems and LLM-powered applications
+- Machine Learning projects
+- Agentic AI and RAG applications
 
 🌱 **Currently learning**
-- Machine Learning fundamentals and model development
-- Deep Learning: Perceptrons, ANN, MLP and CNN
-- Neural network training: Forward Propagation, Loss Functions, Backpropagation and Optimizers
-- Model evaluation, feature engineering and data preprocessing
-- Advanced LLM and Agentic AI concepts
+- Deep Learning and Neural Networks
+- Generative AI and LLM Engineering
 
-💬 **Areas I can discuss**
+💬 **Ask me about**
 - Python and Machine Learning
-- LLMs, RAG and Semantic Search
-- LLM Fine-Tuning: LoRA and QLoRA
-- Agentic AI and Multi-Agent Systems
-- LLM Evaluation and Benchmarking
-- LangChain, Hugging Face and ChromaDB
-- Docker and basic backend/API development
+- LLMs, RAG and Fine-Tuning
+- Agentic AI and LangChain
+- Docker and REST APIs
 
 ⚡ **Fun fact**
 
