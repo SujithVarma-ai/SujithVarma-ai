@@ -1,68 +1,158 @@
-<p align="center">
-  <img src="./banner-pipeline.svg" alt="banner" width="100%"/>
-</p>
-
 # Hi, I'm Sujith Varma 👋
 
-AI/ML Undergraduate passionate about Large Language Models (LLMs), Retrieval-Augmented Generation (RAG), Agentic AI, Generative AI, and Backend Development.
+**AI/ML Undergraduate | Aspiring AI/LLM Engineer**
 
-Currently building practical AI applications, backend services, and production-oriented AI systems.
+I'm an AI/ML undergraduate interested in building Generative AI applications, LLM-powered systems, Retrieval-Augmented Generation (RAG), and Agentic AI workflows.
 
-## 📄 Resume
-
-[![View Resume](https://img.shields.io/badge/View_My_Resume-PDF-red?style=for-the-badge&logo=adobeacrobatreader&logoColor=white)](./Rezume.pdf)
+I have hands-on experience with LLM applications, model fine-tuning, AI evaluation, and Machine Learning projects. I'm also strengthening my foundations in Deep Learning and developing practical, end-to-end AI systems.
 
 ## 💫 About Me
 
-🔭 I’m currently working on  
-Agentic AI, RAG applications & LLM-powered systems
+🔭 **Currently working on**
+- End-to-end Machine Learning project — AgriSupply Intelligence
+- Agentic AI and multi-agent applications
+- RAG systems and LLM-powered applications
 
-🌱 I’m currently learning  
-Deep Learning, Neural Networks, Perceptron, t-SNE & Advanced Cloud/DevOps, AI Agents
+🌱 **Currently learning**
+- Machine Learning fundamentals and model development
+- Deep Learning: Perceptrons, ANN, MLP and CNN
+- Neural network training: Forward Propagation, Loss Functions, Backpropagation and Optimizers
+- Model evaluation, feature engineering and data preprocessing
+- Advanced LLM and Agentic AI concepts
 
-💬 Ask me about  
-Machine Learning (from scratch with NumPy), LLMs, RAG, LLM Fine-Tuning, ASP.NET Core, REST APIs, Docker & CI/CD
+💬 **Areas I can discuss**
+- Python and Machine Learning
+- LLMs, RAG and Semantic Search
+- LLM Fine-Tuning: LoRA and QLoRA
+- Agentic AI and Multi-Agent Systems
+- LLM Evaluation and Benchmarking
+- LangChain, Hugging Face and ChromaDB
+- Docker and basic backend/API development
 
-⚡ Fun fact  
-I enjoy turning AI concepts into practical applications
+⚡ **Fun fact**
+
+I enjoy understanding how AI systems work internally and turning those concepts into practical applications.
+
+## 🧠 AI / ML Learning Journey
+
+**Machine Learning**
+- Data preprocessing and exploratory data analysis
+- Feature preparation and model training
+- Classification and regression
+- Model evaluation and performance comparison
+- Scikit-learn and ML implementation using NumPy
+
+**Deep Learning**
+- Perceptron and Artificial Neural Networks (ANN)
+- Multi-Layer Perceptron (MLP)
+- CNN fundamentals and architecture
+- Convolution, filters, feature maps, stride and padding
+- Pooling, flattening and fully connected layers
+- Forward propagation, loss calculation and backpropagation
+- Optimizers and neural network training
+
+**Generative AI**
+- Large Language Models (LLMs)
+- Retrieval-Augmented Generation (RAG)
+- Embeddings and Vector Databases
+- Prompt Engineering
+- LLM Fine-Tuning: LoRA and QLoRA
+- Agentic AI and Tool Calling
+- Multi-Agent Systems
+- LLM Evaluation and Benchmarking
+
+## 🚀 Featured Projects
+
+### 1. Agentic AI: The Price Is Right
+- Built a multi-agent system with Planner, Scanner, Ensemble and Messaging agents.
+- Integrated LLM-based planning and tool calling.
+- Combined RAG, fine-tuned LLM and neural-network-based pricing approaches.
+- Used ChromaDB, Llama 3.2, GPT, PyTorch and Gradio.
+
+### 2. Advanced RAG Knowledge Base
+- Developed a document-based question-answering application.
+- Implemented document processing, chunking, embeddings and vector retrieval.
+- Used Hugging Face embeddings, ChromaDB, LangChain and Gemini.
+- Explored query rewriting and retrieval improvements.
+
+### 3. Llama 3.2 LoRA & QLoRA Fine-Tuning
+- Fine-tuned Llama 3.2 3B for product-price prediction.
+- Applied supervised fine-tuning, LoRA, QLoRA and 4-bit quantization.
+- Achieved an R² score of 78.9%.
+
+### 4. Universal LLM Benchmark Suite
+- Built a framework to evaluate and compare multiple LLMs.
+- Explored mathematical reasoning, coding, latency, consistency and hallucination-related evaluation.
+- Worked with Gemini, Groq, OpenRouter and DeepSeek model integrations.
+
+### 5. AgriSupply Intelligence — End-to-End ML
+- Developing a modular Machine Learning system for agricultural supply intelligence.
+- Completed Modules 1–3; inventory optimization (Module 4) is in progress.
+- Module 3 uses 13 input features to classify supply risk into Low, Medium and High.
+- Dataset: 111,035 rows.
+
+**Module 3 model comparison — test accuracy**
+
+| Model | Accuracy |
+|---|---:|
+| Random Forest | 48.68% |
+| XGBoost | 47.96% |
+| ANN | 38.28% |
+
+*Random Forest is the selected model so far. Model performance is still being evaluated and improved.*
+
+## 💼 Experience
+
+**AI/LLM Engineer Intern — CittaAI**
+- Evaluated and benchmarked different LLMs.
+- Developed a RAG-based knowledge assistant.
+- Contributed to an ATS chatbot using LLM APIs and Supabase.
+- Worked with embeddings, ChromaDB, retrieval and LLM evaluation.
+
+**AI Intern — SWECHA Telangana (IIIT Hyderabad)**
+- Collected and curated approximately 100 GB of linguistic data for AI/ML applications.
+- Worked on an AI project involving Wikimedia data.
+- Developed an interactive Streamlit application.
+- Collaborated on an AI-focused team project.
 
 ## 💻 Tech Stack
 
-![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-![C#](https://img.shields.io/badge/C%23-%23239120.svg?style=for-the-badge&logo=csharp&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black)
-![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=Plotly&logoColor=white)
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=pytorch&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-%23FFD21E.svg?style=for-the-badge&logo=huggingface&logoColor=black)
-![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![Chroma](https://img.shields.io/badge/Chroma-5A45FF?style=for-the-badge&logoColor=white)
-![ASP.NET Core](https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
-![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
-![Microsoft SQL Server](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
-![Docker Compose](https://img.shields.io/badge/Docker%20Compose-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white)
+**Programming & Data**
+- Python, C#, SQL
+- NumPy, Pandas, Matplotlib, Seaborn
 
-## 🚀 What I Build
+**Machine Learning & Deep Learning**
+- Scikit-learn, PyTorch
+- Machine Learning, Neural Networks, ANN, CNN fundamentals
 
-- AI-powered applications
-- RAG-based knowledge assistants
-- LLM benchmarking systems
-- AI chatbots
-- Full-stack AI applications
-- REST APIs and backend services
-- Containerized applications
+**Generative AI & LLM Engineering**
+- LLMs, Generative AI, RAG
+- Agentic AI, Multi-Agent Systems
+- LoRA, QLoRA, LLM Fine-Tuning
+- LLM Evaluation, Prompt Engineering
+- LangChain, Hugging Face, Transformers
+- OpenAI API, Gemini API
 
-## 📌 Areas of Focus
+**Vector Databases & Retrieval**
+- ChromaDB
+- Embeddings, Semantic Search, Vector Retrieval
 
-AI/ML → LLMs → RAG → Agentic AI → Backend Development → Cloud & DevOps → Production AI Systems
+**Backend & Databases**
+- ASP.NET Core Web API
+- REST APIs, SQL Server, Supabase
+
+**DevOps & Cloud**
+- Docker
+- GitHub Actions (CI)
+- AWS fundamentals: EC2, S3, IAM
+
+**Application Development & Tools**
+- Streamlit, Gradio
+- Git, GitHub, VS Code, Google Colab
+
+## 🎯 Areas of Focus
+
+Machine Learning → Deep Learning → Generative AI → LLM Engineering → RAG → Agentic AI → Production-Oriented AI Systems
 
 ## 🌐 Connect With Me
 
