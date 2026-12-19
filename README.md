@@ -29,30 +29,21 @@ I enjoy understanding how AI systems work internally and turning those concepts 
 ## 🧠 AI / ML Learning Journey
 
 **Machine Learning**
-- Data preprocessing and exploratory data analysis
-- Feature preparation and model training
-- Classification and regression
-- Model evaluation and performance comparison
-- Scikit-learn and ML implementation using NumPy
+- Data Preprocessing and EDA
+- Classification, Regression and Model Evaluation
+- Scikit-learn and NumPy-based ML
 
 **Deep Learning**
-- Perceptron and Artificial Neural Networks (ANN)
-- Multi-Layer Perceptron (MLP)
-- CNN fundamentals and architecture
-- Convolution, filters, feature maps, stride and padding
-- Pooling, flattening and fully connected layers
-- Forward propagation, loss calculation and backpropagation
-- Optimizers and neural network training
+- Perceptron, ANN and MLP
+- CNN Fundamentals
+- Neural Network Training and Backpropagation
 
 **Generative AI**
-- Large Language Models (LLMs)
-- Retrieval-Augmented Generation (RAG)
+- LLMs and Retrieval-Augmented Generation (RAG)
 - Embeddings and Vector Databases
-- Prompt Engineering
-- LLM Fine-Tuning: LoRA and QLoRA
-- Agentic AI and Tool Calling
-- Multi-Agent Systems
-- LLM Evaluation and Benchmarking
+- Prompt Engineering and LLM Fine-Tuning (LoRA / QLoRA)
+- Agentic AI and Multi-Agent Systems
+- Tool Calling, LLM Evaluation and Benchmarking
 
 ## 🚀 Featured Projects
 
