@@ -117,38 +117,66 @@ I enjoy understanding how AI systems work internally and turning those concepts 
 
 ## 💻 Tech Stack
 
-**Programming & Data**
-- Python, C#, SQL
-- NumPy, Pandas, Matplotlib, Seaborn
+### 👨‍💻 Programming Languages
+![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![C#](https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=csharp&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
 
-**Machine Learning & Deep Learning**
-- Scikit-learn, PyTorch
-- Machine Learning, Neural Networks, ANN, CNN fundamentals
+### 📊 Data Analysis & Machine Learning
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![Matplotlib](https://img.shields.io/badge/Matplotlib-ffffff?style=for-the-badge&logo=Matplotlib&logoColor=black)
+![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
 
-**Generative AI & LLM Engineering**
-- LLMs, Generative AI, RAG
-- Agentic AI, Multi-Agent Systems
-- LoRA, QLoRA, LLM Fine-Tuning
-- LLM Evaluation, Prompt Engineering
-- LangChain, Hugging Face, Transformers
-- OpenAI API, Gemini API
+### 🧠 Generative AI & LLM Engineering
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=for-the-badge)
+![Generative AI](https://img.shields.io/badge/Generative_AI-8A2BE2?style=for-the-badge)
+![RAG](https://img.shields.io/badge/RAG-0A9396?style=for-the-badge)
+![Agentic AI](https://img.shields.io/badge/Agentic_AI-6A4C93?style=for-the-badge)
+![Multi-Agent Systems](https://img.shields.io/badge/Multi--Agent_Systems-5A189A?style=for-the-badge)
+![LoRA](https://img.shields.io/badge/LoRA-FF6F00?style=for-the-badge)
+![QLoRA](https://img.shields.io/badge/QLoRA-E76F51?style=for-the-badge)
+![LLM Fine-Tuning](https://img.shields.io/badge/LLM_Fine--Tuning-BC6C25?style=for-the-badge)
+![LLM Evaluation](https://img.shields.io/badge/LLM_Evaluation-2A9D8F?style=for-the-badge)
+![Prompt Engineering](https://img.shields.io/badge/Prompt_Engineering-264653?style=for-the-badge)
 
-**Vector Databases & Retrieval**
-- ChromaDB
-- Embeddings, Semantic Search, Vector Retrieval
+### ⚙️ AI Frameworks & Tools
+![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging_Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![Transformers](https://img.shields.io/badge/Transformers-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![OpenAI API](https://img.shields.io/badge/OpenAI_API-412991?style=for-the-badge&logo=openai&logoColor=white)
+![Gemini API](https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=googlegemini&logoColor=white)
 
-**Backend & Databases**
-- ASP.NET Core Web API
-- REST APIs, SQL Server, Supabase
+### 🗄️ Vector Databases & Retrieval
+![ChromaDB](https://img.shields.io/badge/ChromaDB-5A45FF?style=for-the-badge)
+![Embeddings](https://img.shields.io/badge/Embeddings-4361EE?style=for-the-badge)
+![Semantic Search](https://img.shields.io/badge/Semantic_Search-0077B6?style=for-the-badge)
+![Vector Retrieval](https://img.shields.io/badge/Vector_Retrieval-7209B7?style=for-the-badge)
 
-**DevOps & Cloud**
-- Docker
-- GitHub Actions (CI)
-- AWS fundamentals: EC2, S3, IAM
+### 🔧 Backend & Databases
+![ASP.NET Core Web API](https://img.shields.io/badge/ASP.NET_Core_Web_API-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+![REST APIs](https://img.shields.io/badge/REST_APIs-009688?style=for-the-badge)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white)
 
-**Application Development & Tools**
-- Streamlit, Gradio
-- Git, GitHub, VS Code, Google Colab
+### ☁️ DevOps & Cloud
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)
+
+### 🛠️ Application Development & Tools
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
+![Gradio](https://img.shields.io/badge/Gradio-F97316?style=for-the-badge&logo=gradio&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
+
+**AWS Fundamentals:** EC2 • S3 • IAM
+
+**Machine Learning Fundamentals:** Machine Learning • Neural Networks • ANN • CNN Fundamentals
 
 ## 🎯 Areas of Focus
 
