@@ -48,42 +48,16 @@ I enjoy understanding how AI systems work internally and turning those concepts 
 ## 🚀 Featured Projects
 
 ### 1. Agentic AI: The Price Is Right
-- Built a multi-agent system with Planner, Scanner, Ensemble and Messaging agents.
-- Integrated LLM-based planning and tool calling.
-- Combined RAG, fine-tuned LLM and neural-network-based pricing approaches.
-- Used ChromaDB, Llama 3.2, GPT, PyTorch and Gradio.
+- Multi-agent system combining LLM planning, tool calling, RAG and fine-tuned models.
+- **Tech:** Python, Llama 3.2, GPT, ChromaDB, PyTorch, Gradio.
 
 ### 2. Advanced RAG Knowledge Base
-- Developed a document-based question-answering application.
-- Implemented document processing, chunking, embeddings and vector retrieval.
-- Used Hugging Face embeddings, ChromaDB, LangChain and Gemini.
-- Explored query rewriting and retrieval improvements.
+- Document-based question-answering system with embeddings, vector retrieval and query rewriting.
+- **Tech:** LangChain, Hugging Face, ChromaDB, Gemini.
 
 ### 3. Llama 3.2 LoRA & QLoRA Fine-Tuning
-- Fine-tuned Llama 3.2 3B for product-price prediction.
-- Applied supervised fine-tuning, LoRA, QLoRA and 4-bit quantization.
-- Achieved an R² score of 78.9%.
-
-### 4. Universal LLM Benchmark Suite
-- Built a framework to evaluate and compare multiple LLMs.
-- Explored mathematical reasoning, coding, latency, consistency and hallucination-related evaluation.
-- Worked with Gemini, Groq, OpenRouter and DeepSeek model integrations.
-
-### 5. AgriSupply Intelligence — End-to-End ML
-- Developing a modular Machine Learning system for agricultural supply intelligence.
-- Completed Modules 1–3; inventory optimization (Module 4) is in progress.
-- Module 3 uses 13 input features to classify supply risk into Low, Medium and High.
-- Dataset: 111,035 rows.
-
-**Module 3 model comparison — test accuracy**
-
-| Model | Accuracy |
-|---|---:|
-| Random Forest | 48.68% |
-| XGBoost | 47.96% |
-| ANN | 38.28% |
-
-*Random Forest is the selected model so far. Model performance is still being evaluated and improved.*
+- Fine-tuned Llama 3.2 3B for product-price prediction using LoRA, QLoRA and 4-bit quantization.
+- **Result:** R² score of 78.9%.
 
 ## 💼 Experience
 
