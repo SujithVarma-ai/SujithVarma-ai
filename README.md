@@ -61,17 +61,15 @@ I enjoy understanding how AI systems work internally and turning those concepts 
 
 ## 💼 Experience
 
-**AI/LLM Engineer Intern — CittaAI**
-- Evaluated and benchmarked different LLMs.
-- Developed a RAG-based knowledge assistant.
-- Contributed to an ATS chatbot using LLM APIs and Supabase.
-- Worked with embeddings, ChromaDB, retrieval and LLM evaluation.
+**AI/LLM Engineer Intern | CittaAI**
+- Worked on LLM benchmarking and evaluation.
+- Developed RAG-based applications using LangChain, ChromaDB and Gemini.
+- Contributed to an ATS chatbot using Supabase and LLM APIs.
 
-**AI Intern — SWECHA Telangana (IIIT Hyderabad)**
-- Collected and curated approximately 100 GB of linguistic data for AI/ML applications.
-- Worked on an AI project involving Wikimedia data.
-- Developed an interactive Streamlit application.
-- Collaborated on an AI-focused team project.
+**AI Intern | SWECHA Telangana (IIIT Hyderabad)**
+- Collected and curated 100 GB of linguistic data for AI/ML applications.
+- Contributed to AI project development using Python and Streamlit.
+- Collaborated on a team-based AI project involving Wikimedia data.
 
 ## 💻 Tech Stack
 
